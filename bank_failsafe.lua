@@ -13,11 +13,7 @@
     35 degree lower bound (avoid false triggers in normal maneuvering)
     and a 45 degree upper bound (four-motor recovery limit).
 
-  Note
-    Reimplemented from the original design after the original file was
-    lost. The logic and threshold are the ones flown, and this copy has
-    since been flight-tested successfully. Verify channel assignments
-    before use.
+  Verify channel assignments before use.
 ]]
 
 local MODE_QSTABILIZE = 17        -- ArduPlane QuadPlane mode number
