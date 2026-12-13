@@ -1,6 +1,6 @@
 # ArduPilot Bank-Angle Failsafe
 
-Lua failsafe for a 6-motor tilt-rotor VTOL, written as electrical systems and flight control lead of team Epirus (KRONE UAM club, Kookmin University).
+Lua failsafe for a 6-motor tilt-rotor VTOL, written as electrical systems and flight control lead.
 
 - Watches bank angle at 20 Hz. Past 40 degrees it cuts PWM to the two nacelle motors and forces QSTABILIZE, so the four lift motors recover attitude. It latches until disarm.
 - The 40 degree threshold came from MATLAB/Simulink fault-injection simulation, between 35 degrees (false-trigger bound) and 45 degrees (four-motor recovery limit).
