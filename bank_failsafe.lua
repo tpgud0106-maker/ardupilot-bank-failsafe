@@ -15,8 +15,9 @@
 
   Note
     Reimplemented from the original design after the original file was
-    lost. The logic and threshold are the ones flown; this copy has not
-    been flight-tested. Verify channel assignments before use.
+    lost. The logic and threshold are the ones flown, and this copy has
+    since been flight-tested successfully. Verify channel assignments
+    before use.
 ]]
 
 local MODE_QSTABILIZE = 17        -- ArduPlane QuadPlane mode number
